@@ -2,162 +2,254 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-  <meta name="theme-color" content="#10040b">
-  <title>AZREX Rose</title>
-  <script src="https://telegram.org/js/telegram-web-app.js"></script>
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      overflow: hidden;
-      background: radial-gradient(ellipse at 50% 42%, #4b071c, #210511 42%, #090309);
-      color: white;
-      font-family: Georgia, serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
-
-    .glow {
-      position: absolute;
-      width: 85vw;
-      height: 85vw;
-      max-width: 520px;
-      max-height: 520px;
-      border: 2px solid #ff315f55;
-      border-radius: 50%;
-      box-shadow: 0 0 45px #ff174455,
-                  inset 0 0 45px #ff174422;
-      animation: pulse 3s ease-in-out infinite;
-    }
-
-    .content {
-      position: relative;
-      z-index: 2;
-      padding: 24px;
-      width: 100%;
-      max-width: 520px;
-    }
-
-    .eyebrow {
-      font: 12px Arial, sans-serif;
-      letter-spacing: 5px;
-      text-transform: uppercase;
-      color: #ff9aaf;
-      margin-bottom: 24px;
-    }
-
-    .rose {
-      font-size: clamp(100px, 29vw, 170px);
-      line-height: 1.2;
-      filter: drop-shadow(0 0 18px #ff1744);
-      animation: float 3s ease-in-out infinite;
-    }
-
-    h1 {
-      font-size: clamp(27px, 7vw, 39px);
-      font-weight: normal;
-      margin: 14px 0 10px;
-      text-shadow: 0 0 18px #ff315f88;
-    }
-
-    p {
-      font-size: 17px;
-      line-height: 1.6;
-      color: #f6cbd5;
-      margin: 0 auto;
-      max-width: 340px;
-    }
-
-    .heart {
-      color: #ff456d;
-      display: inline-block;
-      animation: beat 1.1s infinite;
-    }
-
-    .petal {
-      position: absolute;
-      top: -10vh;
-      color: #ff557a;
-      opacity: .65;
-      animation: fall linear infinite;
-    }
-
-    .petal:nth-of-type(1) {
-      left: 12%;
-      animation-duration: 9s;
-      font-size: 20px;
-    }
-
-    .petal:nth-of-type(2) {
-      left: 78%;
-      animation-duration: 12s;
-      animation-delay: 2s;
-      font-size: 15px;
-    }
-
-    .petal:nth-of-type(3) {
-      left: 48%;
-      animation-duration: 10s;
-      animation-delay: 4s;
-      font-size: 23px;
-    }
-
-    @keyframes pulse {
-      50% { transform: scale(1.07); opacity: .65; }
-    }
-
-    @keyframes float {
-      50% { transform: translateY(-12px) scale(1.04); }
-    }
-
-    @keyframes beat {
-      50% { transform: scale(1.35); }
-    }
-
-    @keyframes fall {
-      to { transform: translateY(120vh) rotate(360deg); }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#260914">
+<title>Только для тебя ❤️</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;min-height:100dvh;
+ overflow-x:hidden;color:#fff4ec;
+ font-family:Georgia,serif;
+ background:radial-gradient(ellipse at 50% 20%,#79263f,#3c1025 55%,#180711);
+}
+button{font-family:inherit}
+#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.flake{position:absolute;top:-20px;color:white;animation:fall linear infinite;opacity:.8}
+@keyframes fall{to{transform:translateY(110vh) translateX(25px) rotate(360deg)}}
+.screen{
+ min-height:100vh;min-height:100dvh;
+ display:flex;flex-direction:column;align-items:center;
+ justify-content:center;text-align:center;padding:35px 22px;
+ animation:appear .7s ease;
+}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.hidden{display:none!important}
+h1{
+ color:#ffe0a2;font-size:clamp(35px,10vw,52px);
+ line-height:1.15;text-shadow:0 0 25px #ffc56c77;
+ margin:18px 0;
+}
+p{font-size:17px;line-height:1.65}
+.gold{color:#f6d18b}
+.muted{font-size:14px;opacity:.75}
+.btn{
+ border:1px solid #ffe0a2;
+ background:linear-gradient(135deg,#f9d38c,#bd773e);
+ color:#35101d;padding:16px 25px;
+ border-radius:40px;font-size:16px;font-weight:bold;
+ margin-top:20px;box-shadow:0 5px 25px #e6a75b55;
+}
+.secondary{background:#ffffff0b;color:#ffe2ae;box-shadow:none}
+.ornament{font-size:65px;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.gift{font-size:120px;animation:gift 2s infinite;cursor:pointer}
+@keyframes gift{50%{transform:translateY(-12px) rotate(5deg)}}
+.envelope{
+ width:230px;height:150px;background:#f6d5bd;
+ border-radius:8px;position:relative;margin:35px auto;
+ box-shadow:0 15px 40px #0005;
+}
+.envelope:before{
+ content:"";position:absolute;top:0;left:0;
+ border-left:115px solid transparent;
+ border-right:115px solid transparent;
+ border-top:90px solid #d88a9d;
+ transform-origin:top;transition:.7s;z-index:2;
+}
+.envelope.open:before{transform:rotateX(180deg)}
+.seal{position:absolute;top:60px;left:95px;z-index:3;font-size:38px}
+.paper{
+ width:100%;max-width:440px;max-height:70vh;overflow-y:auto;
+ padding:25px 22px;background:#fff2e4;color:#572333;
+ border-radius:14px;box-shadow:0 15px 50px #0005;
+ text-align:left;line-height:1.75;font-size:16px;
+}
+.paper h2{text-align:center;color:#992d4a}
+.paper p{font-size:16px}
+.rose{font-size:100px;animation:float 3s infinite;filter:drop-shadow(0 0 20px #ff8ca8)}
+.heart{position:fixed;bottom:-30px;z-index:8;animation:up 5s linear forwards;pointer-events:none}
+@keyframes up{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.music{
+ position:fixed;top:14px;right:14px;z-index:10;
+ background:#ffffff15;border:1px solid #f5d28a88;
+ color:white;border-radius:25px;padding:10px 13px;
+}
+.footer{font-size:11px;letter-spacing:3px;opacity:.5;margin-top:30px}
+</style>
 </head>
-
 <body>
-  <div class="glow"></div>
+<div id="snow"></div>
+<button class="music" id="musicBtn" onclick="toggleMusic()">♫ Музыка: выкл.</button>
 
-  <div class="petal">♥</div>
-  <div class="petal">✿</div>
-  <div class="petal">♥</div>
+<section class="screen" id="s1">
+ <div class="ornament">🎄</div>
+ <p class="gold">31 декабря · Особенный вечер</p>
+ <h1>Для моей<br>любимой ❤️</h1>
+ <p>Я приготовил для тебя кое-что особенное...</p>
+ <p class="muted">Маленький мир, в котором только ты и я.</p>
+ <button class="btn" onclick="go(2)">Открыть мой подарок ✨</button>
+ <div class="footer">ТОЛЬКО ДЛЯ ТЕБЯ</div>
+</section>
 
-  <main class="content">
-    <div class="eyebrow">A little gift for you</div>
+<section class="screen hidden" id="s2">
+ <div class="ornament">✨</div>
+ <h1>Это всё<br>для тебя</h1>
+ <p>Мне очень хочется увидеть твою улыбку.</p>
+ <div class="gift" onclick="go(3)">🎁</div>
+ <p class="muted">Нажми на подарок</p>
+</section>
 
-    <div class="rose">🌹</div>
+<section class="screen hidden" id="s3">
+ <h1>Небольшое<br>письмо для тебя 💌</h1>
+ <p>Здесь собраны слова, которые я хочу тебе сказать.</p>
+ <div class="envelope" id="env">
+  <div class="seal">❤️</div>
+ </div>
+ <button class="btn" onclick="openLetter()">Прочитать письмо</button>
+</section>
 
-    <h1>Для тебя <span class="heart">♥</span></h1>
+<section class="screen hidden" id="s4">
+ <div class="paper">
+  <h2>Моя любимая Юля ❤️</h2>
 
-    <p>
-      Пусть эта роза напомнит тебе,
-      что ты особенная. Просто улыбнись —
-      этот маленький момент только для тебя.
-    </p>
-  </main>
+  <p>С Новым годом тебя, моя родная!</p>
 
-  <script>
-    if (window.Telegram && window.Telegram.WebApp) {
-      const app = window.Telegram.WebApp;
-      app.ready();
-      app.expand();
+  <p>Я хочу, чтобы этот год стал для нас особенным.
+  Чтобы мы стали ещё ближе, научились лучше понимать
+  друг друга и ещё сильнее ценить то, что между нами есть.</p>
 
-      try {
-        app.setHeaderColor('#18050d');
-        app.setBackgroundColor('#10040b');
-      } catch(e) {}
-    }
-  </script>
+  <p>Я знаю, что у нас не всегда всё бывает гладко.
+  Бывают ссоры, недопонимания, обиды и моменты,
+  когда мы можем наговорить друг другу лишнего.
+  Но я очень хочу, чтобы в новом году мы научились
+  преодолевать всё это вместе.</p>
+
+  <p>Я не хочу, чтобы очередная ссора становилась причиной
+  отдаляться друг от друга. Хочу, чтобы даже в самые
+  непростые моменты мы находили силы поговорить,
+  услышать друг друга, признать ошибки и помириться.</p>
+
+  <p>Я хочу, чтобы мы не боролись друг с другом,
+  а вместе боролись за наше счастье.
+  Чтобы мы не сдавались из-за трудностей,
+  а становились сильнее после них.</p>
+
+  <p>Хочу больше наших улыбок, объятий, прогулок,
+  смешных моментов и воспоминаний.
+  Хочу поддерживать тебя, радовать, заботиться
+  и быть человеком, рядом с которым тебе спокойно.</p>
+
+  <p>Я не обещаю, что никогда не буду ошибаться.
+  Но обещаю стараться становиться лучше,
+  работать над собой и беречь то, что у нас есть.
+  Мне важно, чтобы ты чувствовала себя любимой,
+  нужной и самой особенной.</p>
+
+  <p>Пусть всё плохое останется позади,
+  а впереди нас ждёт намного больше хорошего.
+  И пусть сколько бы трудностей ни появлялось,
+  мы не забываем, почему выбрали друг друга.</p>
+
+  <p>Я хочу пройти с тобой ещё много счастливых дней.
+  Хочу, чтобы впереди у нас было огромное количество
+  поводов улыбаться и радоваться вместе.</p>
+
+  <p style="text-align:right">
+   С Новым годом, моя любимая!<br>
+   Я тебя очень люблю ❤️
+  </p>
+ </div>
+ <button class="btn" onclick="go(5)">И ещё кое-что... ❤️</button>
+</section>
+
+<section class="screen hidden" id="s5">
+ <div class="rose">🌹</div>
+ <p class="gold">Для самой особенной девушки</p>
+ <h1>С Новым годом,<br>моя любимая!</h1>
+ <p>Пусть у нас будет больше любви,<br>
+ меньше слёз и поводов для ссор,<br>
+ и бесконечно много счастливых моментов.</p>
+ <p>Я выбираю тебя. Сегодня, завтра<br>
+ и в каждом новом году. ❤️</p>
+ <div style="font-size:38px">❤️ 💋 ❤️</div>
+ <button class="btn" onclick="celebrate()">Миллион сердечек для тебя ❤️</button>
+ <div class="footer">ТОЛЬКО ДЛЯ ТЕБЯ</div>
+</section>
+
+<script>
+const tg=window.Telegram?.WebApp;
+if(tg){tg.ready();tg.expand();}
+
+function go(n){
+ document.querySelectorAll('.screen').forEach(x=>x.classList.add('hidden'));
+ document.getElementById('s'+n).classList.remove('hidden');
+ window.scrollTo(0,0);
+ if(tg)tg.HapticFeedback?.impactOccurred('light');
+}
+function openLetter(){
+ document.getElementById('env').classList.add('open');
+ setTimeout(()=>go(4),650);
+}
+function celebrate(){
+ for(let i=0;i<55;i++){
+  setTimeout(()=>{
+   const h=document.createElement('div');
+   h.className='heart';
+   h.textContent=['❤️','💖','💕','🌹','✨'][Math.floor(Math.random()*5)];
+   h.style.left=Math.random()*100+'vw';
+   h.style.fontSize=(18+Math.random()*25)+'px';
+   h.style.animationDuration=(3+Math.random()*3)+'s';
+   document.body.appendChild(h);
+   setTimeout(()=>h.remove(),6000);
+  },i*80);
+ }
+ if(tg)tg.HapticFeedback?.notificationOccurred('success');
+}
+
+const snow=document.getElementById('snow');
+for(let i=0;i<65;i++){
+ const f=document.createElement('span');
+ f.className='flake';
+ f.textContent=Math.random()>.5?'❄':'·';
+ f.style.left=Math.random()*100+'%';
+ f.style.fontSize=(9+Math.random()*16)+'px';
+ f.style.animationDuration=(5+Math.random()*9)+'s';
+ f.style.animationDelay=(-Math.random()*12)+'s';
+ snow.appendChild(f);
+}
+
+let audio=null,musicTimer=null,musicOn=false;
+function toggleMusic(){
+ const btn=document.getElementById('musicBtn');
+ if(musicOn){
+  clearInterval(musicTimer);
+  musicOn=false;
+  btn.textContent='♫ Музыка: выкл.';
+  return;
+ }
+ try{
+  audio=audio||new(window.AudioContext||window.webkitAudioContext)();
+  audio.resume();
+  const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46];
+  let i=0;
+  function play(){
+   if(!musicOn)return;
+   const o=audio.createOscillator(),g=audio.createGain();
+   o.type='sine';o.frequency.value=notes[i++%notes.length];
+   g.gain.setValueAtTime(.0001,audio.currentTime);
+   g.gain.exponentialRampToValueAtTime(.04,audio.currentTime+.08);
+   g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+1);
+   o.connect(g);g.connect(audio.destination);
+   o.start();o.stop(audio.currentTime+1.1);
+  }
+  musicOn=true;play();
+  musicTimer=setInterval(play,850);
+  btn.textContent='♫ Музыка: вкл.';
+ }catch(e){btn.textContent='Музыка недоступна'}
+}
+</script>
 </body>
 </html>
